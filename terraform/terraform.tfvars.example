@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars for a real sandbox deployment (never commit real project IDs or secrets).
+project_id                = "synthetic-orderguard-demo"
+region                    = "us-central1"
+service_name              = "orderguard-agent"
+fast_model                = "gemini-2.5-flash"
+reasoning_model           = "gemini-2.5-pro"
+hitl_refund_threshold_usd = 50
+enable_cloud_dlp          = true
+enable_cloud_trace        = true
